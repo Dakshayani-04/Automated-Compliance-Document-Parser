@@ -1,0 +1,261 @@
+{
+  "ISO-27001": {
+    "name": "ISO/IEC 27001:2013 - Information Security Management",
+    "description": "International standard for information security management systems",
+    "categories": {
+      "access_control": {
+        "name": "Access Control",
+        "requirements": [
+          {
+            "id": "A.9.1.1",
+            "title": "Access Control Policy",
+            "description": "An access control policy shall be established, documented and reviewed",
+            "keywords": ["access control", "access policy", "authorization", "authentication", "user access"]
+          },
+          {
+            "id": "A.9.2.1",
+            "title": "User Registration",
+            "description": "A formal user registration and de-registration process shall be implemented",
+            "keywords": ["user registration", "account provisioning", "user lifecycle", "user management"]
+          },
+          {
+            "id": "A.9.4.1",
+            "title": "Information Access Restriction",
+            "description": "Access to information and application system functions shall be restricted",
+            "keywords": ["least privilege", "need-to-know", "access restriction", "role-based access"]
+          }
+        ]
+      },
+      "cryptography": {
+        "name": "Cryptography",
+        "requirements": [
+          {
+            "id": "A.10.1.1",
+            "title": "Policy on the Use of Cryptographic Controls",
+            "description": "A policy on the use of cryptographic controls shall be developed and implemented",
+            "keywords": ["encryption", "cryptography", "data encryption", "encryption policy", "TLS", "SSL", "AES"]
+          },
+          {
+            "id": "A.10.1.2",
+            "title": "Key Management",
+            "description": "A policy on the use, protection and lifetime of cryptographic keys shall be developed",
+            "keywords": ["key management", "encryption keys", "certificate management", "key rotation", "key storage"]
+          }
+        ]
+      },
+      "physical_security": {
+        "name": "Physical and Environmental Security",
+        "requirements": [
+          {
+            "id": "A.11.1.1",
+            "title": "Physical Security Perimeter",
+            "description": "Security perimeters shall be defined and used to protect areas that contain information",
+            "keywords": ["physical security", "security perimeter", "facility security", "physical access"]
+          },
+          {
+            "id": "A.11.2.1",
+            "title": "Equipment Siting and Protection",
+            "description": "Equipment shall be sited and protected to reduce risks from environmental threats",
+            "keywords": ["equipment protection", "environmental controls", "hardware security"]
+          }
+        ]
+      },
+      "incident_management": {
+        "name": "Information Security Incident Management",
+        "requirements": [
+          {
+            "id": "A.16.1.1",
+            "title": "Responsibilities and Procedures",
+            "description": "Management responsibilities and procedures shall be established for incident response",
+            "keywords": ["incident response", "security incident", "incident management", "incident handling", "breach response"]
+          },
+          {
+            "id": "A.16.1.2",
+            "title": "Reporting Information Security Events",
+            "description": "Information security events shall be reported through appropriate management channels",
+            "keywords": ["incident reporting", "security events", "event logging", "security alerts"]
+          },
+          {
+            "id": "A.16.1.4",
+            "title": "Assessment and Decision on Information Security Events",
+            "description": "Information security events shall be assessed and decisions made",
+            "keywords": ["incident assessment", "threat analysis", "risk assessment", "security evaluation"]
+          }
+        ]
+      },
+      "business_continuity": {
+        "name": "Business Continuity Management",
+        "requirements": [
+          {
+            "id": "A.17.1.1",
+            "title": "Planning Information Security Continuity",
+            "description": "Organization shall determine requirements for information security and continuity",
+            "keywords": ["business continuity", "disaster recovery", "BCP", "DRP", "continuity planning"]
+          },
+          {
+            "id": "A.17.1.2",
+            "title": "Implementing Information Security Continuity",
+            "description": "Organization shall establish, document, implement and maintain processes for business continuity",
+            "keywords": ["backup", "recovery", "continuity procedures", "failover"]
+          }
+        ]
+      },
+      "compliance": {
+        "name": "Compliance",
+        "requirements": [
+          {
+            "id": "A.18.1.1",
+            "title": "Identification of Applicable Legislation",
+            "description": "All relevant legislative, statutory, regulatory and contractual requirements shall be identified",
+            "keywords": ["legal compliance", "regulatory compliance", "statutory requirements", "legal obligations"]
+          },
+          {
+            "id": "A.18.1.5",
+            "title": "Regulation of Cryptographic Controls",
+            "description": "Cryptographic controls shall be used in compliance with relevant agreements, legislation and regulations",
+            "keywords": ["cryptographic compliance", "encryption regulations"]
+          }
+        ]
+      }
+    }
+  },
+  "SOC2": {
+    "name": "SOC 2 Type II - Trust Services Criteria",
+    "description": "AICPA Trust Services Criteria for security, availability, processing integrity, confidentiality, and privacy",
+    "categories": {
+      "security": {
+        "name": "Security",
+        "requirements": [
+          {
+            "id": "CC6.1",
+            "title": "Logical and Physical Access Controls",
+            "description": "The entity implements logical access security software, infrastructure, and architectures",
+            "keywords": ["access control", "authentication", "authorization", "multi-factor authentication", "MFA", "SSO"]
+          },
+          {
+            "id": "CC6.2",
+            "title": "Prior to Issuing System Credentials",
+            "description": "Prior to issuing system credentials and granting access, the entity registers and authorizes new users",
+            "keywords": ["user provisioning", "credential management", "account creation", "access approval"]
+          },
+          {
+            "id": "CC6.6",
+            "title": "Encryption of Data",
+            "description": "The entity implements encryption to protect data at rest and in transit",
+            "keywords": ["encryption", "data protection", "encryption at rest", "encryption in transit", "TLS", "HTTPS"]
+          },
+          {
+            "id": "CC6.7",
+            "title": "Restricted Physical Access",
+            "description": "The entity restricts physical access to facilities and protected information assets",
+            "keywords": ["physical access", "facility security", "data center security"]
+          },
+          {
+            "id": "CC7.2",
+            "title": "Security Incident Detection",
+            "description": "The entity monitors system components and operations to detect security incidents",
+            "keywords": ["monitoring", "intrusion detection", "security monitoring", "SIEM", "logging"]
+          },
+          {
+            "id": "CC7.3",
+            "title": "Security Incident Response",
+            "description": "The entity evaluates security events to determine whether they could impact the system",
+            "keywords": ["incident response", "security incidents", "incident handling", "breach response"]
+          },
+          {
+            "id": "CC7.4",
+            "title": "Response to Security Incidents",
+            "description": "The entity responds to identified security incidents",
+            "keywords": ["incident remediation", "incident management", "security response"]
+          }
+        ]
+      },
+      "availability": {
+        "name": "Availability",
+        "requirements": [
+          {
+            "id": "A1.2",
+            "title": "Environmental Protections",
+            "description": "The entity maintains environmental protections, software, and backup procedures",
+            "keywords": ["backup", "disaster recovery", "environmental controls", "redundancy"]
+          },
+          {
+            "id": "A1.3",
+            "title": "Recovery and Failover",
+            "description": "The entity maintains recovery and failover procedures to meet availability objectives",
+            "keywords": ["disaster recovery", "failover", "high availability", "recovery procedures", "RTO", "RPO"]
+          }
+        ]
+      },
+      "confidentiality": {
+        "name": "Confidentiality",
+        "requirements": [
+          {
+            "id": "C1.1",
+            "title": "Confidential Information Protection",
+            "description": "The entity identifies and maintains confidential information",
+            "keywords": ["data classification", "confidential data", "sensitive information", "PII"]
+          },
+          {
+            "id": "C1.2",
+            "title": "Disposal of Confidential Information",
+            "description": "The entity disposes of confidential information to meet confidentiality objectives",
+            "keywords": ["data disposal", "secure deletion", "data destruction", "sanitization"]
+          }
+        ]
+      },
+      "processing_integrity": {
+        "name": "Processing Integrity",
+        "requirements": [
+          {
+            "id": "PI1.1",
+            "title": "Processing Integrity Objectives",
+            "description": "The entity obtains commitments from vendors and business partners",
+            "keywords": ["data validation", "input validation", "data integrity", "processing accuracy"]
+          },
+          {
+            "id": "PI1.4",
+            "title": "Processing Error Detection",
+            "description": "The entity implements policies and procedures over system processing",
+            "keywords": ["error handling", "data validation", "quality assurance", "monitoring"]
+          }
+        ]
+      }
+    }
+  },
+  "GDPR": {
+    "name": "General Data Protection Regulation",
+    "description": "EU regulation on data protection and privacy",
+    "categories": {
+      "data_protection": {
+        "name": "Data Protection Principles",
+        "requirements": [
+          {
+            "id": "Art.5",
+            "title": "Principles Relating to Processing",
+            "description": "Personal data shall be processed lawfully, fairly and in a transparent manner",
+            "keywords": ["data processing", "lawful processing", "data principles", "transparency"]
+          },
+          {
+            "id": "Art.25",
+            "title": "Data Protection by Design and Default",
+            "description": "Implement appropriate technical and organizational measures for data protection",
+            "keywords": ["privacy by design", "data protection by default", "privacy engineering"]
+          },
+          {
+            "id": "Art.32",
+            "title": "Security of Processing",
+            "description": "Implement appropriate technical and organizational measures to ensure security",
+            "keywords": ["data security", "encryption", "pseudonymization", "security measures"]
+          },
+          {
+            "id": "Art.33",
+            "title": "Notification of Data Breach",
+            "description": "Notify supervisory authority of a personal data breach within 72 hours",
+            "keywords": ["breach notification", "data breach", "incident reporting", "breach response"]
+          }
+        ]
+      }
+    }
+  }
+}
